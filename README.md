@@ -70,7 +70,7 @@ Mémoire partagée : soldes (mp.Array) + un mp.Lock par compte
 **Prérequis :** Python 3.8 ou plus. Aucune bibliothèque externe à installer : le projet utilise uniquement la bibliothèque standard (`threading`, `multiprocessing`, `time`, `random`, `tkinter`).
 
 ```bash
-git clone https://github.com/<votre-nom>/BankCore.git
+git clone https://github.com/islemnaski/BankCore.git
 cd BankCore
 python main.py
 ```
@@ -86,7 +86,7 @@ python interets.py
 python visuel_agence.py
 ```
 
-> Sous Windows, si `python` n'est pas reconnu, utilisez `py` à la place.
+
 
 ## Résultats
 
